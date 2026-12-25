@@ -1,4 +1,5 @@
 # CV Parser
+Turn any CV into a clear candidate profile in seconds.
 
     pip install -r requirements.txt
     streamlit run app.py
