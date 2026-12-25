@@ -94,7 +94,6 @@ with paste_tab:
         analyze(text=pasted)
 if st.button("Try a sample CV"):
     analyze(text=SAMPLE)
-st.caption("CV text is sent to Groq for processing.")
 
 data = st.session_state.get("result")
 if data:
